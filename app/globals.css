@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --font-sans: "Inter";
+  --background: #fffaf4;
+  --foreground: #252226;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+  background: var(--background);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(246, 215, 220, 0.58), transparent 30rem),
+    linear-gradient(180deg, #fffaf4 0%, #fff7fb 48%, #fffaf4 100%);
+  color: var(--foreground);
+  font-family: var(--font-sans), Inter, ui-sans-serif, system-ui, sans-serif;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: #f1ddff;
+  color: #252226;
+}
+
+.section-shell {
+  width: min(1120px, calc(100% - 1.5rem));
+  margin-inline: auto;
+}
+
+.soft-card {
+  border: 1px solid rgba(125, 63, 195, 0.12);
+  background: rgba(255, 255, 255, 0.72);
+  box-shadow: 0 18px 50px rgba(41, 35, 45, 0.08);
+  backdrop-filter: blur(18px);
+}
+
+.focus-ring {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+
+.focus-ring:focus-visible {
+  outline-color: #7d3fc3;
+}
+
+.touch-target {
+  min-height: 2.75rem;
+}
+
+.mobile-safe-bottom {
+  padding-bottom: calc(5.5rem + env(safe-area-inset-bottom));
+}
+
+.field-input {
+  width: 100%;
+  border-radius: 1rem;
+  border: 1px solid rgba(125, 63, 195, 0.18);
+  background: rgba(255, 255, 255, 0.88);
+  padding: 0.85rem 1rem;
+  color: #252226;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.62);
+}
+
+.field-input::placeholder {
+  color: rgba(111, 104, 114, 0.72);
+}
+
+.field-input:focus {
+  outline: 2px solid #7d3fc3;
+  outline-offset: 2px;
+}
